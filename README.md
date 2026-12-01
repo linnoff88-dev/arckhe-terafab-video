@@ -1,8 +1,8 @@
 ï»¿# TeraFab: o maior prêÂ©dio da histêÂ³ria êÂ© uma fêÂ¡brica de chips
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -27,6 +27,6 @@ entregam sêÂ³ uns 2% do que as empresas dele vêÂ£o precisar. A meta ê
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
