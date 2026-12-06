@@ -1,4 +1,4 @@
-[![arckhe-terafab-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-terafab-video/)
+[![arckhe-terafab-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-terafab-video/guia/)
 
 # TeraFab: o maior prédio da história é uma fábrica de chips
 
@@ -11,7 +11,7 @@ entregam só uns 2% do que as empresas dele vão precisar. A meta é chegar a at
 - YouTube (16:9, versão viral): https://www.youtube.com/watch?v=NtuTfKogeIc
 - YouTube Short (9:16, versão viral): https://www.youtube.com/watch?v=q691yAilGsY
 - MP4 16:9 e 9:16: release `video-v2.0.0` (a `video-v1.0.0` guarda a primeira versão).
-- Cursos gratuitos de IA: https://linnoff88-dev.github.io/arckhe-terafab-video
+- Cursos gratuitos de IA: https://linnoff88-dev.github.io/arckhe-terafab-video/guia/
 
 ## Fatos e fontes (conferidos em 11/10/2026)
 
